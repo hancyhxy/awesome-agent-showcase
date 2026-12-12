@@ -1,0 +1,51 @@
+{
+  "id": "x-2131555711842922898",
+  "title": "A rainy Shibuya street, flat then 3D",
+  "summary": "Aesthetic Remake EP05: a telephoto street scene looks flat, then opens into 3D as the lens widens.",
+  "brief": "A ten-second looping rainy-night Shibuya street rendered in three.js: a telephoto lens flattens it into an ink-lined illustration, then a dolly zoom opens the same scene into 3D with wet reflections and neon glow.",
+  "purposes": [
+    "animation-video",
+    "coding"
+  ],
+  "source": {
+    "type": "x-post",
+    "url": "https://x.com/thisishancyhxy/status/2131555711842922898",
+    "author": "thisishancyhxy",
+    "credit": "Xinyi Han (@thisishancyhxy)",
+    "publishedAt": "2026-12-12",
+    "capturedAt": "2026-12-12",
+    "video": "https://video.twimg.com/amplify_video/2131555326185070593/vid/avc1/1280x720/F-xLkZPUP2J-B0Qo.mp4?tag=14"
+  },
+  "rights": {
+    "assets": [
+      {
+        "path": "media/shibuya-2d-3d-cover.webp",
+        "basis": "original"
+      },
+      {
+        "path": "media/shibuya-2d-3d-cover-still.webp",
+        "basis": "original"
+      }
+    ]
+  },
+  "media": [],
+  "prompts": [
+    {
+      "choice": "shibuya-perspective-loop",
+      "status": "proposed",
+      "text": "First install the simcraft skills: git clone https://github.com/dotslashsimran/simcraft ~/simcraft, symlink every folder in ~/simcraft/skills/*/* into ~/.claude/skills, then run npm i inside ~/simcraft. Needs Node 18+ and ffmpeg.\n\nThen read ~/simcraft/skills/video/perspective-illusion/SKILL.md and reference.md, and follow that skill step by step to recreate simran's (@simranrambles) 10-second rainy-night Shibuya loop. Original post: https://x.com/simranrambles/status/2119097166191096197 . The reference video is attached; go through it frame by frame before you start.\n\nRequirements:\n\n1. Telephoto flattening: the camera stays level, about 2° field of view from roughly 400 m away, so the whole street reads as one flat illustration.\n\n2. Dolly zoom: the lens widens while the camera moves in, the subject keeps the same size on screen, the space behind it stretches open, and the flat picture turns 3D.\n\n3. Corner views: swing round the focal point to a street corner; it reads flat on the long lens first, then opens into 3D as the lens widens. Flatten again in the middle and at the flattest moment.\n\n4. Swap objects: change an object's depth position only at the flattest instant (a row becomes a diagonal). Never move it while the camera is moving in depth.\n\n5. Look: ink line art, two-tone flat shading (light / dark), hatching only inside cast shadows; wet-street reflections, warm window glow and bloom, rain streaks at night.\n\n6. Every camera parameter follows one monotone curve; the first and last frame are the same shot, so the 10 s loop is seamless.\n\n7. Render with motion blur (half shutter).\n\nStart from the closest template (scramble_night.html), use render.mjs for stills and compare them against the reference at the same timestamps, then render_fast.mjs --preview for a half-size preview of the whole loop. Stop and ask me after the preview before rendering the final. Do not publish or upload anything.",
+      "label": "Recreate the Shibuya loop"
+    }
+  ],
+  "action": {
+    "label": "Make a Shibuya loop in Atu",
+    "prompt": "shibuya-perspective-loop"
+  },
+  "cover": {
+    "motion": "media/shibuya-2d-3d-cover.webp",
+    "still": "media/shibuya-2d-3d-cover-still.webp"
+  },
+  "collection": "editors-pick",
+  "requirements": [],
+  "revision": "sha256:44a770aac6cb8e7980ecfd52433c9051e95defc60918b67b673e22a391edf6aa"
+}
