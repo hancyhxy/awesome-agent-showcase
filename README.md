@@ -99,7 +99,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 
 <p><strong>A rainy Shibuya street, flat then 3D</strong><br>Aesthetic Remake EP05: a telephoto street scene looks flat, then opens into 3D as the lens widens.</p>
 
-<p>★ Editor's Pick</p>
+<p>★ Editor's Pick · Tested in Hey Atu</p>
 
 <details>
 <summary>Brief</summary>
@@ -429,7 +429,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 
 <p><strong>A rainy Shibuya street, flat then 3D</strong><br>Aesthetic Remake EP05: a telephoto street scene looks flat, then opens into 3D as the lens widens.</p>
 
-<p>★ Editor's Pick</p>
+<p>★ Editor's Pick · Tested in Hey Atu</p>
 
 <details>
 <summary>Brief</summary>
