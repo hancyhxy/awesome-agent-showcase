@@ -99,7 +99,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 
 <p><strong>A looping pixel dive with a director's panel</strong><br>Aesthetic Remake EP04: Night Dive rebuilt as layered pixel art, with live sliders to tune every element.</p>
 
-<p>★ Editor's Pick</p>
+<p>★ Editor's Pick · Tested in Hey Atu</p>
 
 <details>
 <summary>Brief</summary>
@@ -429,7 +429,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 
 <p><strong>A looping pixel dive with a director's panel</strong><br>Aesthetic Remake EP04: Night Dive rebuilt as layered pixel art, with live sliders to tune every element.</p>
 
-<p>★ Editor's Pick</p>
+<p>★ Editor's Pick · Tested in Hey Atu</p>
 
 <details>
 <summary>Brief</summary>
