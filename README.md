@@ -99,7 +99,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 
 <p><strong>A shopping site where models walk the runway</strong><br>Aesthetic Remake EP06: a shopping page where looks walk toward you; tap a model to see its pieces.</p>
 
-<p>★ Editor's Pick</p>
+<p>★ Editor's Pick · Tested in Hey Atu</p>
 
 <details>
 <summary>Brief</summary>
@@ -429,7 +429,7 @@ A browser garden of three pixel-art trees built on bones: a tap makes one trembl
 
 <p><strong>A shopping site where models walk the runway</strong><br>Aesthetic Remake EP06: a shopping page where looks walk toward you; tap a model to see its pieces.</p>
 
-<p>★ Editor's Pick</p>
+<p>★ Editor's Pick · Tested in Hey Atu</p>
 
 <details>
 <summary>Brief</summary>
